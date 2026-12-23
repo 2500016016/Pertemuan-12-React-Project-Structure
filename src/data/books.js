@@ -1,0 +1,98 @@
+export const booksData = [
+  {
+    id: 1,
+    title: "Laskar Pelangi",
+    author: "Andrea Hirata",
+    category: "Fiksi",
+    year: 2005,
+    pages: 529,
+    rating: 4.8,
+    cover: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400&q=80",
+    description:
+      "Kisah inspiratif sepuluh anak dari keluarga miskin di Pulau Belitung yang berjuang meraih pendidikan dan mimpi di tengah keterbatasan.",
+  },
+  {
+    id: 2,
+    title: "Bumi Manusia",
+    author: "Pramoedya Ananta Toer",
+    category: "Sejarah",
+    year: 1980,
+    pages: 535,
+    rating: 4.9,
+    cover: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400&q=80",
+    description:
+      "Novel pertama dari Tetralogi Buru yang mengisahkan perjalanan Minke, seorang pribumi terpelajar di masa kolonial Hindia Belanda.",
+  },
+  {
+    id: 3,
+    title: "Filosofi Teras",
+    author: "Henry Manampiring",
+    category: "Pengembangan Diri",
+    year: 2018,
+    pages: 346,
+    rating: 4.7,
+    cover: "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=400&q=80",
+    description:
+      "Pengantar filsafat Stoa yang dikemas secara ringan dan relevan untuk membantu generasi modern mengelola emosi negatif dan stres.",
+  },
+  {
+    id: 4,
+    title: "Atomic Habits",
+    author: "James Clear",
+    category: "Pengembangan Diri",
+    year: 2018,
+    pages: 320,
+    rating: 4.9,
+    cover: "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=400&q=80",
+    description:
+      "Panduan praktis tentang bagaimana perubahan-perubahan kecil yang konsisten dapat menghasilkan perubahan besar dalam hidup.",
+  },
+  {
+    id: 5,
+    title: "Laut Bercerita",
+    author: "Leila S. Chudori",
+    category: "Fiksi",
+    year: 2017,
+    pages: 379,
+    rating: 4.8,
+    cover: "https://images.unsplash.com/photo-1495640388908-05fa85288e61?w=400&q=80",
+    description:
+      "Novel fiksi sejarah yang menggambarkan kisah persahabatan, cinta, keluarga, dan kehilangan di masa-masa pergolakan politik tahun 1998.",
+  },
+  {
+    id: 6,
+    title: "Clean Code",
+    author: "Robert C. Martin",
+    category: "Teknologi",
+    year: 2008,
+    pages: 464,
+    rating: 4.7,
+    cover: "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=400&q=80",
+    description:
+      "Buku klasik pemrograman yang membahas prinsip, pola, dan praktik terbaik untuk menulis kode yang rapi, mudah dibaca, dan mudah dirawat.",
+  },
+  {
+    id: 7,
+    title: "Sapiens",
+    author: "Yuval Noah Harari",
+    category: "Sejarah",
+    year: 2011,
+    pages: 512,
+    rating: 4.8,
+    cover: "https://images.unsplash.com/photo-1476275466078-4007374efbbe?w=400&q=80",
+    description:
+      "Menelusuri sejarah singkat umat manusia dari zaman purba hingga era modern, serta bagaimana peradaban terbentuk.",
+  },
+  {
+    id: 8,
+    title: "Design Patterns",
+    author: "Gang of Four",
+    category: "Teknologi",
+    year: 1994,
+    pages: 395,
+    rating: 4.6,
+    cover: "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=400&q=80",
+    description:
+      "Referensi fundamental tentang solusi desain perangkat lunak berorientasi objek yang dapat digunakan kembali.",
+  },
+];
